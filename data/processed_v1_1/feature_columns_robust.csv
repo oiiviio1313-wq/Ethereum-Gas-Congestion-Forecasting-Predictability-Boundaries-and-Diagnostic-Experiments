@@ -1,0 +1,14 @@
+feature
+transaction_count_t
+gas_used_ratio_t
+avg_gas_per_tx_t
+gas_limit_t
+base_fee_gwei_t
+hour_sin
+hour_cos
+dow_sin
+dow_cos
+is_weekend
+ma_gas_used_10
+ma_base_fee_10
+std_gas_used_5
